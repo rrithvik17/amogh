@@ -1,0 +1,72 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+node.exe : ΓÜá Warning: Next.js inferred your workspace root, 
+but it may not be correct.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo          : NotSpecified: (ΓÜá Warning: Ne... 
+   not be correct.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ We detected multiple lockfiles and selected the directory of 
+C:\Users\rithv\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js 
+config, or consider removing one of the lockfiles if it's not 
+needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-con
+fig-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\rithv\Desktop\TenderTitan-main\frontend\package-lo
+ck.json
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 9.6s
+  Running TypeScript ...
+Failed to compile.
+
+./app/(dashboard)/profile/page.tsx:67:9
+Type error: Type 'Resolver<{ company_name: string; 
+minimum_turnover: unknown; emd_amount: unknown; 
+solvency_amount: unknown; net_worth: unknown; tender_fee: 
+unknown; pbg_percentage: unknown; required_experience_years: 
+unknown; past_projects_count: unknown; project_value_criterion: 
+unknown; ... 8 more ...; local_office_required?: bool...' is 
+not assignable to type 'Resolver<{ company_name: string; 
+minimum_turnover: number; emd_amount: number; solvency_amount: 
+number; net_worth: number; tender_fee: number; pbg_percentage: 
+number; required_experience_years: number; ... 10 more ...; 
+certifications?: string | undefined; }, any, { ...; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ company_name: string; 
+minimum_turnover: number; emd_amount: number; solvency_amount: 
+number; net_worth: number; tender_fee: number; pbg_percentage: 
+number; required_experience_years: number; ... 10 more ...; 
+certifications?: string | undefined; }>' is not assignable to 
+type 'ResolverOptions<{ company_name: string; minimum_turnover: 
+unknown; emd_amount: unknown; solvency_amount: unknown; 
+net_worth: unknown; tender_fee: unknown; pbg_percentage: 
+unknown; required_experience_years: unknown; 
+past_projects_count: unknown; project_value_criterion: unknown; 
+... 8 more ...; local_office_required...'.
+      Type 'unknown' is not assignable to type 'number'.
+
+[0m [90m 65 |[39m
+ [90m 66 |[39m     [36mconst[39m form [33m=[39m 
+useForm[33m<[39m[33mProfileFormValues[39m[33m>[39m({
+[31m[1m>[22m[39m[90m 67 |[39m         resolver[33m:[39m 
+zodResolver(profileSchema)[33m,[39m
+ [90m    |[39m         [31m[1m^[22m[39m
+ [90m 68 |[39m         defaultValues[33m:[39m {
+ [90m 69 |[39m             company_name[33m:[39m 
+[32m""[39m[33m,[39m
+ [90m 70 |[39m             minimum_turnover[33m:[39m 
+[35m0[39m[33m,[39m[0m
+Next.js build worker exited with code: 1 and signal: null

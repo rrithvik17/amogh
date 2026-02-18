@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  /* Enterprise Light Theme (Clean) */
+  --background: #F4F6FA;
+  /* Soft neutral enterprise background */
+  --foreground: #0F172A;
+  /* Slate-900 */
+  --primary: #2563EB;
+  /* Clean Enterprise Blue */
+  --primary-foreground: #FFFFFF;
+  --section-alt: #EEF2F8;
+  /* Light gray-blue (Sidebar/Alt) */
+  --muted: #F1F5F9;
+  /* Slate-100 */
+  --muted-foreground: #475569;
+  /* Slate-600 */
+  --border: #E2E8F0;
+  /* Slate-200 */
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
+  /* Slate-900 */
+  --ring: #2563EB;
+  --input: #E2E8F0;
+}
+
+.dark {
+  /* Minimal Dark Mode (Synced to keep app functional if toggled, but focus is light) */
+  --background: #020617;
+  --foreground: #F8FAFC;
+  --primary: #3B82F6;
+  --primary-foreground: #FFFFFF;
+  --section-alt: #1E293B;
+  --muted: #1E293B;
+  --muted-foreground: #94A3B8;
+  --border: #1E293B;
+  --card: #0F172A;
+  --card-foreground: #F8FAFC;
+  --ring: #3B82F6;
+  --input: #1E293B;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-section-alt: var(--section-alt);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Utilities */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  max-width: 1200px;
+}
+
+@utility perspective-1000 {
+  perspective: 1000px;
+}
+
+@utility preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@utility backface-hidden {
+  backface-visibility: hidden;
+}
